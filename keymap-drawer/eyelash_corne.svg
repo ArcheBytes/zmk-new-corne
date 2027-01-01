@@ -594,8 +594,8 @@ rect.held, rect.combo.held {
 <text x="280" y="83" class="combo shifted">_</text>
 </g>
 <g class="combo combopos-5">
-<rect rx="6" ry="6" x="238" y="106" width="28" height="26" class="combo"/>
-<text x="252" y="119" class="combo tap">_</text>
+<rect rx="6" ry="6" x="294" y="112" width="28" height="26" class="combo"/>
+<text x="308" y="125" class="combo tap">_</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="266" y="137" width="28" height="26" class="combo"/>
@@ -933,8 +933,8 @@ rect.held, rect.combo.held {
 <text x="280" y="83" class="combo shifted">_</text>
 </g>
 <g class="combo combopos-5">
-<rect rx="6" ry="6" x="238" y="106" width="28" height="26" class="combo"/>
-<text x="252" y="119" class="combo tap">_</text>
+<rect rx="6" ry="6" x="294" y="112" width="28" height="26" class="combo"/>
+<text x="308" y="125" class="combo tap">_</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="266" y="137" width="28" height="26" class="combo"/>
@@ -1267,8 +1267,8 @@ rect.held, rect.combo.held {
 <text x="280" y="83" class="combo shifted">_</text>
 </g>
 <g class="combo combopos-5">
-<rect rx="6" ry="6" x="238" y="106" width="28" height="26" class="combo"/>
-<text x="252" y="119" class="combo tap">_</text>
+<rect rx="6" ry="6" x="294" y="112" width="28" height="26" class="combo"/>
+<text x="308" y="125" class="combo tap">_</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="266" y="137" width="28" height="26" class="combo"/>
@@ -1601,8 +1601,8 @@ rect.held, rect.combo.held {
 <text x="280" y="83" class="combo shifted">_</text>
 </g>
 <g class="combo combopos-5">
-<rect rx="6" ry="6" x="238" y="106" width="28" height="26" class="combo"/>
-<text x="252" y="119" class="combo tap">_</text>
+<rect rx="6" ry="6" x="294" y="112" width="28" height="26" class="combo"/>
+<text x="308" y="125" class="combo tap">_</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="266" y="137" width="28" height="26" class="combo"/>
@@ -1925,8 +1925,8 @@ rect.held, rect.combo.held {
 <text x="280" y="83" class="combo shifted">_</text>
 </g>
 <g class="combo combopos-5">
-<rect rx="6" ry="6" x="238" y="106" width="28" height="26" class="combo"/>
-<text x="252" y="119" class="combo tap">_</text>
+<rect rx="6" ry="6" x="294" y="112" width="28" height="26" class="combo"/>
+<text x="308" y="125" class="combo tap">_</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="266" y="137" width="28" height="26" class="combo"/>
@@ -2280,8 +2280,8 @@ rect.held, rect.combo.held {
 <text x="280" y="83" class="combo shifted">_</text>
 </g>
 <g class="combo combopos-5">
-<rect rx="6" ry="6" x="238" y="106" width="28" height="26" class="combo"/>
-<text x="252" y="119" class="combo tap">_</text>
+<rect rx="6" ry="6" x="294" y="112" width="28" height="26" class="combo"/>
+<text x="308" y="125" class="combo tap">_</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="266" y="137" width="28" height="26" class="combo"/>
@@ -2608,8 +2608,8 @@ rect.held, rect.combo.held {
 <text x="280" y="83" class="combo shifted">_</text>
 </g>
 <g class="combo combopos-5">
-<rect rx="6" ry="6" x="238" y="106" width="28" height="26" class="combo"/>
-<text x="252" y="119" class="combo tap">_</text>
+<rect rx="6" ry="6" x="294" y="112" width="28" height="26" class="combo"/>
+<text x="308" y="125" class="combo tap">_</text>
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="266" y="137" width="28" height="26" class="combo"/>
