@@ -41,6 +41,10 @@
   time-to-max-speed-ms = <1200>;
 };
 
+&lt {
+  flavor = "hold-preferred";
+};
+
 
 / {
   behaviors {
@@ -98,10 +102,6 @@
       #binding-cells = <0>;
       bindings = <&kp LALT>, <&tog L_FN>, <&to L_GAMING>;
       tapping-term-ms = <200>;
-  };
-
-  &lt {
-      flavor = "hold-preferred";
   };
 
   parens: parens {
